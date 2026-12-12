@@ -83,7 +83,8 @@ export type PassionProject = {
   kicker: string;
   mobileKicker?: string;
   title: string;
-  desktopHref?: string;
+  /** External case study. The whole card is a link when this is set. */
+  href?: string;
   tags: string[];
   /** Tags shown on the mobile carousel, which differ from the desktop card. */
   mobileTags?: string[];
